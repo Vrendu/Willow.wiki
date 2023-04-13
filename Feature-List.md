@@ -10,7 +10,7 @@
    * App will utilize Google Maps API, since house search is location dependent
 
 1. Search(1 day)
-   * Users can search for homes in their chosen location
+   * Users can search for listings in their chosen location
 
 1. User Auth (2 days)
     * user can log in, log out, and create account 
