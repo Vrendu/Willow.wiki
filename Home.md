@@ -1,6 +1,6 @@
 Welcome to the Zillow-Clone wiki!
 
-# Zillow Clone Design Documents
+# Willow Design Documents
 
 [Dummy Link, will become link to live app](https://github.com/Vrendu)
 
