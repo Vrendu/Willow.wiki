@@ -1,8 +1,14 @@
-Feature 1: Listings - CRUD
+1) Listings - CRUD
 
-Feature 2: Favorites - CRUD
+2) Favorites - CRUD
 
-Feature 3: Map - Google Maps
+3) Map - Google Maps
 
-Feature 4: Search
+4) Search
+
+5) User Auth
+
+6) Hosting
+
+7) Production README
 
