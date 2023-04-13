@@ -1,4 +1,4 @@
-Welcome to the Zillow-Clone wiki!
+Welcome to the Willow wiki!
 
 # Willow Design Documents
 
