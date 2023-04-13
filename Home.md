@@ -6,7 +6,7 @@ Welcome to the Zillow-Clone wiki!
 
 * [Feature List](https://github.com/Vrendu/Zillow-Clone/wiki/Feature-List)
 * [Backend Routes](https://github.com/Vrendu/Zillow-Clone/wiki/Backend-Routes)
-* [Database Schema]
+* [Database Schema](https://github.com/Vrendu/Zillow-Clone/wiki/Database-Scheme)
 * [Frontend Routes and Components]
 * [MVP List]
 * [Sample State]
