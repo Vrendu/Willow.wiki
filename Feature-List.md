@@ -1,4 +1,4 @@
-This Zillow clone will allow users to search for, or manage their own house listings in their chosen area. 
+Willow, a Zillow clone will allow users to search for, or manage their own house listings in their chosen area. 
 
 
 1. Listings - CRUD (2 days)
