@@ -16,8 +16,8 @@ Willow, a Zillow clone will allow users to search for, or manage their own house
    * Users can search for listings in their chosen location
 
 ### 5. User Auth (2 days)
-    * user can log in, log out, and create account 
-    * user can demo login
+   * user can log in, log out, and create account 
+   * user can demo login
 
 ### 6. Hosting (1 day)
 
