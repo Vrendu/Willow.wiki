@@ -6,7 +6,7 @@ Welcome to the Willow wiki!
 
 * [Feature List](https://github.com/Vrendu/Zillow-Clone/wiki/Feature-List)
 * [Backend Routes](https://github.com/Vrendu/Zillow-Clone/wiki/Backend-Routes)
-* [Database Schema](https://github.com/Vrendu/Zillow-Clone/wiki/Database-Scheme)
+* [Database Schema](https://github.com/Vrendu/Willow/wiki/Database-Schema)
 * [Frontend Routes and Components](https://github.com/Vrendu/Zillow-Clone/wiki/Frontend-Routes-and-Components)
 * [MVP List](https://github.com/Vrendu/Zillow-Clone/wiki/MVP-List)
 * [Sample State](https://github.com/Vrendu/Zillow-Clone/wiki/Sample-State)
