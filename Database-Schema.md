@@ -8,7 +8,6 @@
 | `city`       | string    | not null                       |
 | `state`      | string    | not null                       |
 | `zip_code`   | string    | not null                       |
-| `position`   | array    | not null                       |
 | `price`      | decimal   | not null                       |
 | `poster_id`  | integer   | not null, unique, foreign_key  |
 | `created_at` | datetime  | not null                       |
