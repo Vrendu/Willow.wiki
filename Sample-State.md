@@ -1,7 +1,7 @@
 ```
 {
   listings: {
-    data: [
+    1:
       {
         id: 1,
         address: '1310 Fillmore St',
@@ -15,6 +15,7 @@
         created_at: '2023-04-13T12:34:56.789Z',
         updated_at: '2023-04-13T12:34:56.789Z'
       },
+    2: 
       {
         id: 2,
         address: '4576 Shawnee Way',
@@ -28,12 +29,10 @@
         created_at: '2023-04-12T09:12:34.567Z',
         updated_at: '2023-04-12T09:12:34.567Z'
       }
-    ],
-    loading: false,
-    error: null
+    
   },
   favorites: {
-    data: [
+    1: 
       {
         id: 1,
         user_id: 1,
@@ -41,6 +40,7 @@
         created_at: '2023-04-13T12:34:56.789Z',
         updated_at: '2023-04-13T12:34:56.789Z'
       },
+    2:
       {
         id: 2,
         user_id: 1,
@@ -48,19 +48,14 @@
         created_at: '2023-04-12T09:12:34.567Z',
         updated_at: '2023-04-12T09:12:34.567Z'
       }
-    ],
-    loading: false,
-    error: null
   },
   user: {
-    data: {
+    1: {
       id: 1,
       email: 'johndoe@example.com',
       created_at: '2023-04-13T12:34:56.789Z',
       updated_at: '2023-04-13T12:34:56.789Z'
-    },
-    loading: false,
-    error: null
+    }
   },
   map: {
     center: {
@@ -87,13 +82,15 @@
         address: '4576 Shawnee Way',
         price: 850000
       }
-    ]
-  },
-  search: {
-    query: '',
-    results: [],
-    loading: false,
-    error: null
   }
+  ui: 
+    {
+       loading: true
+    }
+  errors: 
+   {
+    login: ["Incorrect username/password combination"],
+    chirpForm: ["Chirp body cannot be blank"],
+   }
 }
 ```
