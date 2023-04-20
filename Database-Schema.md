@@ -1,5 +1,5 @@
 
-### Listings 
+### `listings` 
 
 | Column     | Data Type | Details                        |
 |------------|-----------|--------------------------------|
@@ -16,7 +16,7 @@
 * index on poster_id, unique: true
 * poster_id foreign key referencing user table primary key
 
-### Favorites 
+### `favorites` 
 
 | Column     | Data Type | Details                              |
 |------------|-----------|--------------------------------------|
@@ -31,7 +31,7 @@
 * listing_id foreign key referencing listing table primary key
 
 
-### Users 
+### `users` 
 
 | Column          | Data Type | Details               |
 |-----------------|-----------|-----------------------|
