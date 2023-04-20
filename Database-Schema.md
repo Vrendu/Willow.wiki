@@ -13,6 +13,9 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
+* index on poster_id, unique: true
+* poster_id foreign key referencing user table primary key
+
 ### Favorites 
 
 | Column     | Data Type | Details                              |
@@ -23,6 +26,9 @@
 | `created_at` | datetime  | not null                             |
 | `updated_at` | datetime  | not null                             |
 
+* index on user_id, listing_id
+* user_id foreign key referencing user table primary key
+* listing_id foreign key referencing listing table primary key
 
 
 ### Users 
@@ -34,6 +40,10 @@
 | `password_digest` | string    | not null              |
 | `created_at`      | datetime  | not null              |
 | `updated_at`      | datetime  | not null              |
+
+* index on email, id, unique: true
+* index on session_token, unique: true
+
 
 
 
