@@ -57,32 +57,6 @@
       updated_at: '2023-04-13T12:34:56.789Z'
     }
   },
-  map: {
-    center: {
-      lat: 37.7749,
-      lng: -122.4194
-    },
-    zoom: 12,
-    markers: [
-      {
-        id: 1,
-        position: {
-          lat: 37.47,
-          lng: -122.2612
-        },
-        address: '1310 Fillmore St',
-        price: 1200000
-      },
-      {
-        id: 2,
-        position: {
-          lat: 37.691269
-          lng: -121.880282
-        },
-        address: '4576 Shawnee Way',
-        price: 850000
-      }
-  }
   ui: 
     {
        loading: true
