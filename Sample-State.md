@@ -86,6 +86,7 @@
   ui: 
     {
        loading: true
+       modal: true
     }
   errors: 
    {
